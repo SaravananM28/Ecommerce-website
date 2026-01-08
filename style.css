@@ -1,0 +1,473 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:Arial, Helvetica, sans-serif;
+    scroll-behavior: smooth;
+}
+/*  Nav Bar */
+.navsection{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 8px;
+}
+.searching{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.secondNav{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.logos{
+    width: 40px;
+    border-radius: 50%;
+}
+.home{
+    display: flex;
+    text-align: center;
+    justify-self: center;
+    align-items: center;
+}
+#navselect{
+    background-color: rgba(205, 204, 204, 0.052);
+    padding: 10px 15px;
+    border-radius: 12px;
+}
+.ip{
+    background-color: rgba(205, 204, 204, 0.052);
+    padding: 10px 15px;
+    border-radius: 12px;
+
+}
+
+/*  Main content */
+.organic{
+    color: green;
+}
+.title{
+    padding-top: 120px;
+    padding-left: 50px;
+    line-height: 40px;
+    background: url("./Asserts/Images/flex.jpg");
+    background-position: bottom;
+    background-size: cover;
+    height:fit-content;
+}
+.subtitle{
+    color: gray;
+}
+.btn{
+    padding: 12px 15px;
+    margin: 2px;
+    border-radius: 20px;
+    background-color: green;
+    color: white;
+}
+.btn2{
+    padding: 12px 15px;
+    margin: 2px;
+    border-radius: 20px;
+    background-color: black;
+    color: white;
+}
+.achivements{
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    justify-self: center;
+    font-weight: bolder;
+    font-size: 1.5rem;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    color: rgb(13, 49, 231);
+}
+.achivements section{
+    display: flex;
+    gap: 20px;
+}
+#subselect{
+    border: 0px;
+    padding-left: 4px;
+}
+.goods{
+    display: flex;
+    justify-self: center;
+    margin-top: 40px;
+}
+.goodcard1{
+    padding: 10px;
+    background-color: green;
+    color: white;
+
+}
+.goodcard2{
+    padding: 10px;
+    background-color: rgb(5, 50, 5);
+    color: white;
+
+}
+.goodcard3{
+    padding: 10px;
+    background-color: rgb(223, 95, 44);
+    color: white;
+}
+
+/*  Category  */
+.subtitle{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 10px 20px;
+}
+.subtitle > h2{
+    font-weight: 700;
+    color: black;
+}
+.view{
+    color: white;
+    background-color: green;
+    border-radius: 10px;
+    padding: 10px;
+}
+.category{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 30px 0;
+}
+.circlimg{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
+/*  Best Selling products   */
+.productsline{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+}
+.product{
+    display: flex;
+    flex-direction: column;
+    width: 170px;
+}
+.product > button{
+    width: 80px;
+}
+.product > img{
+    width: 130px;
+    height: 130px;
+}
+/* flex images*/
+.flexpic{
+    background: url("./Asserts/Images/flex1.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 95vw;
+    height: 100vh;
+    justify-self: center;
+    position: relative;
+    margin-top: 40px;
+}
+.flexpich3 {
+    color: white;
+    font-size: 2rem;
+    display: flex;
+    position: absolute;
+    top: 200px;
+    left: 100px;
+}
+.flexpicp{
+    color: white;
+    font-size: 1.8rem;
+    display: flex;
+    position: absolute;
+    top: 260px;
+    left: 100px;
+}
+.flexpicbtn{
+    color: white;
+    font-size: 1.3rem;
+    display: flex;
+    position: absolute;
+    top: 340px;
+    left: 100px;
+    background: none;
+}
+.flexpic2{
+    background: url("./Asserts/Images/flex3.jpg");
+    background-position: center;
+    margin-top: 40px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 95vw;
+    height: 70vh;
+    justify-self: center;
+    position: relative;
+}
+.flexpic3{
+    background: url("./Asserts/Images/flex4.jpg");
+    background-position: center;
+    margin-top: 40px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 95vw;
+    height: 50vh;
+    justify-self: center;
+    position: relative;
+}
+.flexpich33{
+    color: white;
+    font-size: 2rem;
+    display: flex;
+    position: absolute;
+    top: 120px;
+    left: 100px;
+}
+.flexpicp3{
+    color: white;
+    font-size: 1.8rem;
+    display: flex;
+    position: absolute;
+    top: 200px;
+    left: 100px;
+}
+.flexpicbtn3{
+    color: white;
+    font-size: 1.3rem;
+    display: flex;
+    position: absolute;
+    top: 270px;
+    left: 100px;
+    background: none;
+}
+.form{
+    background: url("./Asserts/Images/flex2.jpg");
+    height: 400px;
+    width: 95vw;
+    background-size: cover;
+    margin-top: 40px;
+    justify-self: center;
+    display: grid;
+    grid-template-columns: auto auto;
+    color: white;
+}
+.discounts{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding-top: 130px;
+    font-size: 1.7rem;
+}
+.para{
+    display: inline-block;
+    font-size: 1rem;
+    padding-left: 40px;
+}
+.frm > form{
+    display: flex;
+    flex-direction: column;
+    padding-top: 150px;
+    gap: 10px;
+}
+.frm > form > input{
+    width: 300px;
+    padding: 12px 0;
+    background: white;
+
+}
+
+.submiting{
+    width: 300px;
+    padding: 12px 0;
+    background: rgb(14, 11, 11);
+    color: white;
+}
+.frm > form > input:-webkit-input-placeholder{
+    margin-left: 20px;
+}
+.people{
+    padding: 8px 12px;
+    margin: 2px 2px;
+    border-radius: 5px;
+    background-color: rgba(210, 188, 138, 0.472);
+    border: 0px;
+}
+.peopleslook{
+    margin-top: 60px;
+    margin-bottom: 20px;
+}
+/*  Merits    */
+.merits{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+}
+.boxes{
+    border: 1px solid black;
+    border-radius: 5px;
+    margin-top: 100px;
+    width: 350px;
+    padding: 10px;
+}
+.log{
+    margin-left: 30px;
+}
+/* about us */
+.about{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 100px;
+    margin-bottom: 80px;
+}
+.abouts{
+    display: flex;
+    margin-right: 60px; 
+    gap: 180px;   
+}
+.subscribe{
+    line-height: 30px;
+    margin-left: 30px;
+    margin-bottom: 30px;
+}
+#mailing{
+    padding: 8px 70px;
+    background-color: rgba(175, 170, 165, 0.209);
+    border: 0px;
+}
+.flows{
+    display: flex;
+    gap: 0;
+}
+.subscriping{
+    color: white;
+    background-color: black;
+    padding: 12px 18px;
+}
+.invisible{
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+.invisible:hover{
+    opacity: 1;
+}
+/*  Mobile screen */
+@media screen and (max-width:430px){
+    *{
+        max-width: 100vw;
+    }
+    .navsection{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        background-size: contain;
+        background-repeat: no-repeat;
+    }
+    .title{
+        max-width: 100vw;
+    }
+    .achivements{
+        display: flex;
+        flex-direction: column;
+        padding: 10px 0px;
+    }   
+    .goods{
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+    .goodcard1{
+        width: 100%;
+    }
+    .category{
+        display: flex;
+        flex-flow: row;
+        overflow-x: scroll;
+        scrollbar-width: none;
+    }
+    .circlimg{
+        margin: 2px 8px;
+        padding: 2px 8px;
+    }
+    .category p{
+        justify-content: space-around;
+        
+    }
+    .productsline{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .product{
+        padding: 20px;
+        width: 250px;
+        font-size: larger;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .product > img{
+        width: 180px;
+        height: 180px;
+        padding-bottom: 20px;
+    }
+    .flexpic{
+        background-size: contain;
+        margin-top: 12px;
+        padding-top: 2px;
+        background-repeat: no-repeat;
+        height: 300px;
+    }
+    .looking{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .merits{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+    .boxes{
+        margin-top: 10px;
+    }
+    .about{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 18px;
+
+    }
+    .abouts{
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 2px;
+        margin-left: 35%;
+    }
+    .form{
+        display: flex;
+        flex-direction: column;
+        background-size: contain;
+        background-repeat: no-repeat;
+    }
+    .frm{
+        display: flex;
+        flex-direction: column;
+        width: 60%;
+        visibility: hidden;
+    }
+}
